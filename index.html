@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>alphaClashPro</title>
+      <!-- custom css link  -->
+      <link rel="stylesheet" href="css/style.css" />
+      <!-- Tailwind + Daisy UI CDN Link -->
+      <link
+         href="https://cdn.jsdelivr.net/npm/daisyui@5"
+         rel="stylesheet"
+         type="text/css"
+      />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   </head>
+   <body
+      class="min-h-screen w-full mx-auto bg-[#010313] bg-[url('images/background.png')] bg-gradient-to-b bg-no-repeat bg-center"
+   >
+      <!-- Home Section Start-->
+      <section id="homeSection" class="home">
+         <!-- Home Content Container -->
+         <div class="flex justify-center items-center min-h-screen">
+            <div class="flex flex-col items-center gap-13">
+               <h1 class="text-7xl text-[#ffffffE6] font-bold">
+                  ALPHABET CLASH
+               </h1>
+               <p class="text-2xl font-medium text-white">
+                  Unleash Your Keyboard Kung Fu : Press “Enter” to Play
+               </p>
+               <!-- Play Now Button -->
+               <button
+                  id="playNowBtn"
+                  class="btn btn-secondary px-8 text-black font-bold"
+               >
+                  Play Now
+               </button>
+            </div>
+         </div>
+      </section>
+      <!-- Home Section End -->
+
+      <!-- Play Now Section Start -->
+      <section id="playSection" class="playNow hidden pt-10 pb-10">
+         <!-- Display board Div -->
+         <div
+            class="h-[450px] w-3/4 mx-auto bg-[#FFFFFFB3] rounded-2xl border-[20px] border-[#010313CC ] grid place-items-center"
+         >
+            <span id="current-alphabet" class="text-9xl font-bold text-black"
+               >Y</span
+            >
+         </div>
+         <!-- Keyboard Div Start-->
+         <div class="mt-8 mb-5">
+            <div class="my-1 flex w-full justify-center gap-2">
+               <kbd id="q" class="kbd">q</kbd>
+               <kbd id="w" class="kbd">w</kbd>
+               <kbd id="e" class="kbd">e</kbd>
+               <kbd id="r" class="kbd">r</kbd>
+               <kbd id="t" class="kbd">t</kbd>
+               <kbd id="y" class="kbd">y</kbd>
+               <kbd id="u" class="kbd">u</kbd>
+               <kbd id="i" class="kbd">i</kbd>
+               <kbd id="o" class="kbd">o</kbd>
+               <kbd id="p" class="kbd">p</kbd>
+            </div>
+            <div class="my-1 flex w-full justify-center gap-2">
+               <kbd id="a" class="kbd">a</kbd>
+               <kbd id="s" class="kbd">s</kbd>
+               <kbd id="d" class="kbd">d</kbd>
+               <kbd id="f" class="kbd">f</kbd>
+               <kbd id="g" class="kbd">g</kbd>
+               <kbd id="h" class="kbd">h</kbd>
+               <kbd id="j" class="kbd">j</kbd>
+               <kbd id="k" class="kbd">k</kbd>
+               <kbd id="l" class="kbd">l</kbd>
+            </div>
+            <div class="my-1 flex w-full justify-center gap-2">
+               <kbd id="z" class="kbd">z</kbd>
+               <kbd id="x" class="kbd">x</kbd>
+               <kbd id="c" class="kbd">c</kbd>
+               <kbd id="v" class="kbd">v</kbd>
+               <kbd id="b" class="kbd">b</kbd>
+               <kbd id="n" class="kbd">n</kbd>
+               <kbd id="m" class="kbd">m</kbd>
+               <kbd class="kbd">/</kbd>
+            </div>
+         </div>
+         <!-- Life & Score -Div Start -->
+         <div class="w-3/4 mx-auto flex justify-between">
+            <!-- Life Button -->
+            <button class="btn btn-primary px-9 bg-green-600">
+               Life
+               <span class="ml-1"
+                  ><img
+                     src="/images/icons/life.svg"
+                     alt="svg file of Life Icon"
+               /></span>
+               <!-- Life update span -->
+               <span id="life" class="font-bold ml-1">5</span>
+            </button>
+            <!-- Life Button End -->
+
+            <!-- Score Button Start-->
+            <button class="btn btn-secondary p x-9">
+               Score
+               <span class="ml-1"
+                  ><img src="/images/icons/dollar.svg" alt=""
+               /></span>
+               <!-- Score update span -->
+               <span id="score" class="ml-1 font-bold">0</span>
+            </button>
+         </div>
+      </section>
+      <!-- Play Now Section End -->
+
+      <!-- Score Section Start -->
+      <section
+         id="final-score"
+         class="scroe hidden flex justify-center items-center min-h-screen"
+      >
+         <!-- score content div start -->
+         <div
+            class="flex flex-col gap-4 p-12 items-center border border-[#FFFFFF33] rounded-2xl bg-custom-gradient"
+         >
+            <p class="text-6xl text-white">
+               <span class="font-extrabold">Score :</span>
+               <!-- final score span -->
+               <span id="total-score" class="font-bold ml-1 text-white">0</span>
+            </p>
+            <!-- play again btn start -->
+            <button
+               id="play-again"
+               class="btn bg-[#FFFFFFFF] px-5 text-black font-bold"
+            >
+               Play Again
+               <span class="w-4 h-4"
+                  ><img src="/images/icons/retry.png" alt=""
+               /></span>
+            </button>
+            <!-- btn end -->
+            <p class="text-xl font-medium text-white">
+               Practice Will Make You Pro
+            </p>
+            <button id="quit-game" class="mt-5 btn btn-primary bg-red-500 px-5">
+               Quit Game
+            </button>
+         </div>
+         <!-- Score content div end -->
+      </section>
+      <!-- Score Section End -->
+      <p class="text-center">
+         <span class="bg-green-500 text-white"
+            >&copy; codeByRahat--all rights reserved.</span
+         >
+      </p>
+
+      <!-- JavaScript LInk -->
+      <script src="js/utility.js"></script>
+      <script src="js/main.js"></script>
+   </body>
+</html>
